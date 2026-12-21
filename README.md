@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:EC4899,33:14B8A6,66:6366F1,100:1D4ED8&height=200&section=header&text=LP&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=novice%20outside%2C%20AI%20inside&descAlignY=66&descSize=18#gh-dark-mode-only" width="100%" /><img src="https://capsule-render.vercel.app/api?type=venom&color=0:F9A8D4,33:5EEAD4,66:A5B4FC,100:60A5FA&height=200&section=header&text=LP&fontSize=72&fontColor=172554&fontAlignY=42&desc=novice%20outside%2C%20AI%20inside&descAlignY=66&descSize=18#gh-light-mode-only" width="100%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0%3AEC4899%2C33%3A14B8A6%2C66%3A6366F1%2C100%3A1D4ED8&height=200&section=header&text=LP&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=novice%20outside%2C%20AI%20inside&descAlignY=66&descSize=18" /><img src="https://capsule-render.vercel.app/api?type=venom&color=0:F9A8D4,33:5EEAD4,66:A5B4FC,100:60A5FA&height=200&section=header&text=LP&fontSize=72&fontColor=172554&fontAlignY=42&desc=novice%20outside%2C%20AI%20inside&descAlignY=66&descSize=18" width="100%" /></picture>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2DD4BF&center=true&vCenter=true&width=560&lines=I+love+technology%2C+but+I'm+just+a+novice.;Every+project+here+was+built+by+AI.;I+bring+the+ideas%2C+AI+writes+the+code.)](https://git.io/typing-svg)
 
@@ -42,8 +42,8 @@ So I let AI do the heavy lifting: small iOS utilities, system tweaks, and tools 
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" /><img width="49%" src="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" /></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LinkPass888&layout=compact&langs_count=5&card_width=450&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" /><img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LinkPass888&layout=compact&langs_count=5&card_width=450&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" /><img width="40%" src="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LinkPass888&layout=compact&langs_count=5&card_width=450&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" /><img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LinkPass888&layout=compact&langs_count=5&card_width=450&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" /></picture>
 
 </div>
 
