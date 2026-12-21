@@ -1,7 +1,7 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:EC4899,33:14B8A6,66:6366F1,100:1D4ED8&height=200&section=header&text=LP&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=novice%20outside%2C%20AI%20inside&descAlignY=66&descSize=18" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0%3AEC4899%2C33%3A14B8A6%2C66%3A6366F1%2C100%3A1D4ED8&height=200&section=header&text=LP&fontSize=72&fontColor=ffffff&fontAlignY=42&desc=novice%20outside%2C%20AI%20inside&descAlignY=66&descSize=18" />
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:F9A8D4,33:5EEAD4,66:A5B4FC,100:60A5FA&height=200&section=header&text=LP&fontSize=72&fontColor=172554&fontAlignY=42&desc=novice%20outside%2C%20AI%20inside&descAlignY=66&descSize=18" width="100%" />
 </picture>
 
@@ -29,38 +29,33 @@ So I let AI do the heavy lifting: small iOS utilities, system tweaks, and tools 
 
 <a href="https://github.com/LinkPass888/AirBeep">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=AirBeep&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=AirBeep&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=AirBeep&description_lines_count=2&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=AirBeep&description_lines_count=2&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
   </picture>
-</a>
-<a href="https://github.com/LinkPass888/CarCanvas">
+</a><a href="https://github.com/LinkPass888/CarCanvas">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=CarCanvas&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=CarCanvas&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=CarCanvas&description_lines_count=2&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=CarCanvas&description_lines_count=2&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
   </picture>
-</a>
-<a href="https://github.com/LinkPass888/Kazumi-Swift">
+</a><a href="https://github.com/LinkPass888/Kazumi-Swift">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Kazumi-Swift&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Kazumi-Swift&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Kazumi-Swift&description_lines_count=2&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Kazumi-Swift&description_lines_count=2&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
   </picture>
-</a>
-<a href="https://github.com/LinkPass888/placard">
+</a><a href="https://github.com/LinkPass888/placard">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=placard&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=placard&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=placard&description_lines_count=2&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=placard&description_lines_count=2&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
   </picture>
-</a>
-<a href="https://github.com/LinkPass888/Surge">
+</a><a href="https://github.com/LinkPass888/Surge">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Surge&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Surge&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Surge&description_lines_count=2&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Surge&description_lines_count=2&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
   </picture>
-</a>
-<a href="https://github.com/LinkPass888/Sideload">
+</a><a href="https://github.com/LinkPass888/Sideload">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Sideload&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Sideload&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Sideload&description_lines_count=2&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=Sideload&description_lines_count=2&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
   </picture>
 </a>
 
@@ -81,8 +76,8 @@ So I let AI do the heavy lifting: small iOS utilities, system tweaks, and tools 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC&include_all_commits=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LinkPass888&show_icons=true&card_width=450&bg_color=F8FAFC&title_color=2563EB&text_color=475569&icon_color=14B8A6&border_color=A5B4FC" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LinkPass888&layout=compact&langs_count=5&card_width=450&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=2DD4BF&border_color=30363D" />
